@@ -15,7 +15,6 @@
 - SPRINGBOOT
 
 ## 📈 Coding Practice
-- Active on LeetCode
 - Regular problem solving
 
 ---
